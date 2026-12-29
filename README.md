@@ -3,7 +3,7 @@ MicroJson
 
 [![NuGet version](https://badge.fury.io/nu/MicroJson.svg)](https://badge.fury.io/nu/MicroJson)
 [![Build status](https://github.com/mganss/MicroJson/actions/workflows/build.yml/badge.svg?branch=master)](https://github.com/mganss/MicroJson/actions/workflows/build.yml)
-[![Coverage](https://sonarcloud.io/api/project_badges/measure?project=mganss_MicroJson&metric=coverage)](https://sonarcloud.io/dashboard?id=mganss_MicroJson)
+[![Coverage](https://img.shields.io/sonar/coverage/mganss_MicroJson?server=https%3A%2F%2Fsonarcloud.io)](https://sonarcloud.io/dashboard?id=mganss_MicroJson)
 [![Sonarcloud Quality Gate](https://sonarcloud.io/api/project_badges/measure?project=mganss_MicroJson&metric=alert_status)](https://sonarcloud.io/dashboard?id=mganss_MicroJson)
 
 [![net10.0](https://img.shields.io/badge/net-10.0-brightgreen.svg)](https://img.shields.io/badge/net-10.0-brightgreen.svg)
