@@ -13,6 +13,7 @@ and trimming. Use it where you need JSON support and want the smallest binary po
 
 Serialization code is generated at compile time by a source generator that ships in the package. There is no reflection
 at runtime, so there are no trimming or AOT warnings, and only the code your types actually need ends up in your binary.
+It is the sister library of [MicroXml](https://github.com/mganss/MicroXml).
 
 Binary size
 -----------
